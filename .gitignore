@@ -1,0 +1,8 @@
+# Data lokal / pribadi
+config.json
+location-cache.json
+reminder.log
+*.log
+
+# Claude Code
+.claude/

@@ -1,0 +1,4 @@
+﻿# Pesan pengingat setelah adzan. Satu pesan per baris; dipilih acak.
+# Baris yang diawali # diabaikan. {sholat} akan diganti nama sholat (mis. Dzuhur).
+1 jam sudah berlalu semenjak adzan berkumandang, Sholatlah segera sebelum di sholatkan
+1 jam sudah berlalu semenjak adzan berkumandang, Sholatlah, rezeki bukan datang karena kamu bekerja, melainkan karena Allah yang memberinya
