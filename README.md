@@ -27,7 +27,7 @@ Pengingat sholat 5 waktu untuk **Windows** yang berjalan diam-diam di background
 
 1. Unduh project ini: tombol **Code → Download ZIP** lalu ekstrak, atau:
    ```powershell
-   git clone https://github.com/<username>/muslim-prayer-reminder.git
+   git clone https://github.com/hapis09/mulim-prayer-reminder.git
    ```
 2. Buka PowerShell di folder project, lalu jalankan:
    ```powershell
